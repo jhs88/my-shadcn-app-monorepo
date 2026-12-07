@@ -12,7 +12,6 @@
     "test": "turbo test",
     "check-types": "turbo check-types",
     "verify": "pnpm test:tooling && pnpm lint && pnpm check-types && pnpm test && pnpm build",
-    "scanner": "turbo scanner",
     "changeset": "changeset",
     "version-packages": "changeset version",
     "release": "turbo run build --affected && changeset publish",
